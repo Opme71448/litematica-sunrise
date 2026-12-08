@@ -6,7 +6,7 @@ authors = ["Noizzy"]
 license = "MIT"
 api = "0.2"
 side = "client"
-capabilities = []
+capabilities = ["registries"]
 
 [native]
 game = "26.3"
